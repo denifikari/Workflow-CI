@@ -1,0 +1,5 @@
+https://hub.docker.com/repository/docker/denifikari/workflow-ci-mlflow/general
+
+http://127.0.0.1:5000/#/experiments/1/runs/7b3e60990eac4eda8904c5caf7cc8a55
+http://127.0.0.1:5000/#/experiments/1
+
